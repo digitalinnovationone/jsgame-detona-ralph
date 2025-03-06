@@ -24,6 +24,27 @@
   justify-content: center;
 }
 
+.control {
+  margin-right: 60px;
+}
+
+.control button {
+  font-size: 20px;
+  color: #420404;
+  padding: 10px;
+  margin: 10px;
+  display: list-item;
+  text-shadow: 2px 2px #ffffff;
+  background: #cecaca;
+  border: 2px solid #000000;
+  cursor: pointer;
+}
+
+.control button:hover {
+  color: #ffd700;
+  text-shadow: 2px 2px #030303;
+}
+
 .square {
   height: 150px;
   width: 150px;
