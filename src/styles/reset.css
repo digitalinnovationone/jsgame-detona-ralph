@@ -1,0 +1,12 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    .press-start-2p-regular {
+        font-family: "Press Start 2P";
+        font-weight: 400;
+        font-style: normal;
+    }
+
+}
