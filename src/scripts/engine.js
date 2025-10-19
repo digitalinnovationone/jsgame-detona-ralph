@@ -4,12 +4,14 @@ const state = {
     enemy: document.querySelector(".enemy"),
     timeLeft: document.querySelector("#time-left"),
     score: document.querySelector("#score"),
+    life: document.querySelector("#life"),
   },
   values: {
     gameVelocity: 1000,
     hitPosition: 0,
     result: 0,
     curretTime: 60,
+    lifePlayer: 3,
   },
   actions: {
     timerId: setInterval(randomSquare, 1000),
@@ -53,7 +55,16 @@ function addListenerHitBox() {
         state.view.score.textContent = state.values.result;
         state.values.hitPosition = null;
         playSound("hit");
-      }
+      } else{
+          state.values.lifePlayer --;
+          state.view.life.textContent = `x${state.values.lifePlayer}`;
+          if (state.values.lifePlayer <= 0){
+              playSound("gameOver");
+              clearInterval(state.actions.countDownTimerId);
+              clearInterval(state.actions.timerId);
+              alert("Game Over! Você perdeu");
+          }
+        }
     });
   });
 }
